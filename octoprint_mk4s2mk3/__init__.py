@@ -17,7 +17,7 @@ Deploy verificado (2026-08-24, OctoPrint 1.11.6): empaquetar como pip
 podman cp al contenedor + pip install --no-deps --no-build-isolation,
 podman restart mk3. Los plugins de la farm viven en el venv del contenedor
 (/usr/local/lib/python3.10/site-packages/), NO en el volumen.
-Receta completa en references/octoprint-plugin-deploy.md del skill.
+Receta completa de deploy en el README de este repo.
 
 IMPORTANTE: este plugin NO sustituye al conversor offline. Imprimir el
 gcode MK4S original (solo con este guardián) produce deadlock serial

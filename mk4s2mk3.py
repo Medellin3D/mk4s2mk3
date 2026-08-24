@@ -4,7 +4,7 @@
 mk4s2mk3.py — Convierte G-code generado por OrcaSlicer para Prusa MK4S/MK4 (firmware Buddy)
 a G-code compatible con Original Prusa i3 MK3S/MK3S+ (Einsy, firmware 3.x).
 
-Ver matriz y checklist en references/gcode-mk4s-to-mk3s.md del skill m3d-prusa-farm.
+Ver matriz y checklist en docs/gcode-compatibility.md de este repo.
 
 Uso:
   mk4s2mk3.py ENTRADA.gcode [-o SALIDA.gcode] [--verify SALIDA.gcode]
