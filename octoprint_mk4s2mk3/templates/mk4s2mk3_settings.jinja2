@@ -1,0 +1,19 @@
+<div class="control-group">
+    <label class="control-label">Guardi&aacute;n MK4S&rarr;MK3S</label>
+    <div class="controls">
+        <label class="checkbox">
+            <input type="checkbox" data-bind="checked: settings.plugins.mk4s2mk3.rewrite_m862_3">
+            Reescribir M862.3 con modelo no-MK3 a "MK3S"
+        </label>
+        <label class="checkbox">
+            <input type="checkbox" data-bind="checked: settings.plugins.mk4s2mk3.cap_feedrates">
+            Limitar feedrates (mm/s)
+        </label>
+        <div class="row-fluid">
+            <span class="span6">Impresi&oacute;n m&aacute;x <input type="number" data-bind="value: settings.plugins.mk4s2mk3.print_mm_s"></span>
+            <span class="span6">Viaje m&aacute;x <input type="number" data-bind="value: settings.plugins.mk4s2mk3.travel_mm_s"></span>
+        </div>
+        <label>Comandos a eliminar (coma-separados, "M115 U" = solo con arg U)</label>
+        <textarea class="block" rows="2" data-bind="value: settings.plugins.mk4s2mk3.drop_commands"></textarea>
+    </div>
+</div>
