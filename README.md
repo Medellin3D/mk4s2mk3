@@ -102,6 +102,10 @@ python3 tests/test_regression.py
 Solo copiar el script a la máquina que convierte (es standalone):
 
 ```bash
+# Prueba rápida con el fixture incluido (2 capas, ~50 líneas):
+python3 mk4s2mk3.py tests/fixtures/sample_mk4s.gcode -o /tmp/out.gcode
+# → VERIFY OK; M204 P4000 → P800/P1000 por feature, M862.3 → "MK3S"
+
 scp mk4s2mk3.py usuario@host:/usr/local/bin/   # o donde prefieras
 python3 mk4s2mk3.py entrada.gcode -o salida_MK3S.gcode
 ```
@@ -157,6 +161,7 @@ octoprint_mk4s2mk3/          # plugin OctoPrint (guardián en vivo)
   __init__.py
   templates/mk4s2mk3_settings.jinja2
 tests/test_regression.py     # regresión: cada assert = un bug histórico
+tests/fixtures/sample_mk4s.gcode  # ejemplo Orca MK4S mínimo (verificable)
 docs/gcode-compatibility.md  # matriz Buddy→Einsy, límites, checklist
 docs/material-compatibility.md  # temps/LA K/volumétricos por material
 setup.py                     # packaging del plugin
